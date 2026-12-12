@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://promptparafoto.com.br/sitemap.xml
